@@ -436,8 +436,399 @@
   - 应收应付账龄
   - 收支明细
 
-### 8. 系统设置
-#### 8.1 企业信息
+### 8. 客户关系管理（CRM）
+#### 8.1 线索管理
+- **线索来源**：
+  - 来源类型（网络推广/展会/电话营销/客户介绍/广告投放/其他）
+  - 渠道细分（具体推广渠道、展会名称等）
+  - 来源追踪码
+- **线索列表**：
+  - 线索编号、线索名称
+  - 联系人、联系电话、微信
+  - 预计需求、预算金额
+  - 预计成交时间、意向等级（A/B/C/D级）
+  - 所属行业、公司规模
+  - 省份、城市、详细地址
+  - 负责人、协同人
+  - 状态（待跟进/跟进中/已转化/已流失/已无效）
+  - 首次接触时间、最后跟进时间
+  - 跟进次数、备注
+- **操作按钮**：
+  - 新增线索、编辑、删除
+  - 分配负责人、转移线索
+  - 转化为客户
+  - 导入、导出
+  - 批量分配、批量转化
+
+#### 8.2 商机管理
+- **商机阶段**：
+  - 阶段定义（初步接洽/需求分析/方案报价/谈判协商/合同审核/赢单/输单）
+  - 阶段顺序、阶段预计天数
+  - 赢单率配置
+- **商机列表**：
+  - 商机编号、商机名称
+  - 客户、关联联系人
+  - 商机金额、预计成交日期
+  - 商机来源、商机类型（新客户/老客户/追加销售）
+  - 销售阶段、阶段停留天数
+  - 负责人、协同人
+  - 竞争对手信息
+  - 赢单概率、预计佣金
+  - 下一步行动、下次跟进时间
+  - 创建时间、最后更新时间
+  - 状态（进行中/已赢单/已输单/已暂停）
+  - 赢单/输单原因、备注
+- **操作按钮**：
+  - 新增商机、编辑、删除
+  - 推进阶段、阶段回退
+  - 标记赢单/输单
+  - 关联销售订单
+  - 导入、导出
+  - 商机看板视图（按阶段展示）
+
+#### 8.3 客户联系人管理
+- **联系人列表**：
+  - 联系人编号、客户
+  - 姓名、职位、部门
+  - 手机、电话、微信、邮箱
+  - 性别、生日
+  - 决策角色（决策者/影响者/执行者/商务对接）
+  - 婚姻状况、爱好
+  - 负责人
+  - 首要联系人（是否主要对接人）
+  - 状态（在职/离职）
+  - 备注、自定义字段
+- **操作按钮**：
+  - 新增联系人、编辑、删除
+  - 查看跟进记录
+  - 发送邮件/短信
+  - 导入、导出
+
+#### 8.4 客户跟进记录
+- **跟进方式**：
+  - 方式类型（电话/微信/上门拜访/邮件/短信/其他）
+  - 方式图标、颜色标识
+- **跟进记录**：
+  - 记录编号、客户
+  - 联系人、商机（如有关联）
+  - 跟进方式、跟进时间
+  - 跟进人
+  - 跟进主题、跟进内容
+  - 下次跟进时间、下次跟进计划
+  - 跟进结果（有意向/待考虑/无意向/已成交/已流失）
+  - 客户反馈、客户需求
+  - 关联附件（图片、文档、录音）
+  - 提醒设置（是否需要提醒）
+  - 创建时间
+- **操作按钮**：
+  - 新增跟进、编辑、删除
+  - 快捷跟进模板
+  - 转化为任务
+  - 导出
+  - 语音转文字
+- **跟进看板**：
+  - 今日待跟进客户
+  - 逾期未跟进客户
+  - 近期需要回访客户
+  - 跟进热力图（客户互动频率）
+
+#### 8.5 客户公海池
+- **公海规则**：
+  - 自动回收规则（N天未跟进自动回收到公海）
+  - 客户分配上限（每人最多持有客户数）
+  - 领取规则（每天可领取数量）
+  - 客户保护期（新客户N天内不可被其他人领取）
+- **公海客户列表**：
+  - 客户编号、客户名称
+  - 行业、地区
+  - 预计需求、预算金额
+  - 最后跟进时间、跟进次数
+  - 原负责人、回收原因
+  - 在公海池天数
+  - 客户等级、意向度
+- **操作按钮**：
+  - 领取客户、批量领取
+  - 分配客户、批量分配
+  - 查看客户详情
+  - 导出
+
+#### 8.6 客户画像与标签
+- **客户标签**：
+  - 系统标签（自动打标）
+    - 消费能力标签（高价值/中价值/低价值）
+    - 活跃度标签（活跃/一般/沉睡/流失）
+    - 购买偏好标签（价格敏感/品质追求/服务导向）
+    - 生命周期标签（新客户/成长期/成熟期/衰退期）
+  - 自定义标签（手动打标）
+    - 行业标签、区域标签
+    - 产品偏好标签、活动偏好标签
+- **客户画像**：
+  - 基础画像（年龄、性别、地区、行业）
+  - 消费画像（消费金额、消费频次、客单价）
+  - 行为画像（购买时间偏好、付款方式偏好、沟通偏好）
+  - 社交画像（微信绑定、关注公众号）
+  - 价值画像（RFM模型分析、客户价值等级）
+- **操作按钮**：
+  - 手动打标签、批量打标签
+  - 标签管理（新增、编辑、删除标签）
+  - 查看画像详情
+  - 按标签筛选客户
+
+#### 8.7 客户服务管理
+- **服务工单**：
+  - 工单编号、工单标题
+  - 客户、联系人
+  - 工单类型（咨询/投诉/建议/售后/维修）
+  - 优先级（紧急/高/中/低）
+  - 工单状态（待处理/处理中/待客户确认/已关闭/已撤销）
+  - 处理人、处理部门
+  - 工单来源（电话/邮件/网站/APP/转接）
+  - 关联订单、关联产品
+  - 问题描述、处理方案
+  - 客户满意度、客户评价
+  - 创建时间、完成时间
+  - 工作时长统计
+- **服务记录**：
+  - 记录编号、工单
+  - 处理人、处理时间
+  - 处理内容、处理结果
+  - 关联附件
+  - 内部备注
+- **操作按钮**：
+  - 新增工单、编辑、删除
+  - 分配工单、转派工单
+  - 关闭工单、重新打开
+  - 关联知识库
+  - 满意度回访
+  - 导入、导出
+
+#### 8.8 客户回访管理
+- **回访计划**：
+  - 计划编号、计划名称
+  - 回访类型（新客户回访/售后回访/节日回访/生日回访/投诉回访）
+  - 回访方式（电话/微信/上门）
+  - 计划回访时间
+  - 执行人
+  - 回访对象筛选条件
+  - 回访模板、回访问题
+  - 状态（待执行/执行中/已完成/已取消）
+- **回访记录**：
+  - 记录编号、回访计划
+  - 客户、联系人
+  - 回访时间、回访人
+  - 回访方式
+  - 回访问题及回答
+  - 客户满意度、客户反馈
+  - 后续跟进计划
+  - 关联录音（如有）
+  - 创建时间
+- **操作按钮**：
+  - 新增回访计划、批量生成回访计划
+  - 执行回访、记录回访结果
+  - 暂停回访、取消回访
+  - 导入、导出
+  - 回访统计分析
+
+#### 8.9 CRM统计分析
+- **销售漏斗分析**：
+  - 各阶段商机数量
+  - 各阶段商机金额
+  - 阶段转化率
+  - 平均停留时长
+  - 赢单率趋势
+- **线索分析**：
+  - 线索来源分布
+  - 线索转化率
+  - 线索转化周期
+  - 各渠道ROI分析
+- **客户分析**：
+  - 客户增长趋势
+  - 客户活跃度分析
+  - 客户价值分析（ABC分类）
+  - 客户流失分析
+  - 客户地区分布
+- **跟进分析**：
+  - 跟进量统计
+  - 跟进及时率
+  - 跟进效果分析
+  - 销售人员工作量统计
+- **业绩排行**：
+  - 新增客户排行
+  - 销售额排行
+  - 跟进次数排行
+  - 赢单率排行
+
+### 9. 生产管理（建材行业特色）
+#### 9.1 生产计划管理
+- **生产工单**：
+  - 工单编号、工单名称
+  - 生产类型（自产/委外加工）
+  - 关联销售订单、关联客户
+  - 产品、计划数量、完成数量
+  - 计划开工时间、计划完工时间
+  - 实际开工时间、实际完工时间
+  - 生产车间、生产线
+  - 负责人、状态
+  - 领料状态、入库状态
+  - 备注、附件
+- **工序管理**：
+  - 工序编号、工序名称
+  - 所属产品、工序顺序
+  - 工序类型（主要工序/辅助工序）
+  - 标准工时、计件单价
+  - 工艺要求、质量标准
+  - 所需设备、所需技能
+- **生产派工**：
+  - 派工单号、生产工单
+  - 工序、派工数量
+  - 派工人员、派工设备
+  - 计划开工、计划完工
+  - 实际开工、实际完工
+  - 完工数量、合格数量、报废数量
+  - 工时统计、计件工资
+- **操作按钮**：
+  - 新增工单、编辑、删除
+  - 工序配置、派工
+  - 开始生产、暂停生产、完成生产
+  - 领料、报工、质检
+  - 打印工单、导出
+
+#### 9.2 物料需求管理
+- **BOM管理**：
+  - BOM编号、BOM名称
+  - 产品、版本号
+  - 生效日期、失效日期
+  - 状态（草稿/正式/失效）
+  - 审核人、审核时间
+- **BOM明细**：
+  - 父项产品、子项物料
+  - 用量、损耗率
+  - 层级、序号
+  - 替代物料
+  - 是否关键件
+- **物料需求计划**：
+  - 计划编号、计划类型
+  - 计划周期、计划日期
+  - 产品、计划数量
+  - 库存数量、在途数量
+  - 需求数量、建议采购数量
+  - 建议到货时间
+  - 计划状态、执行状态
+- **操作按钮**：
+  - 新增BOM、BOM复制、BOM版本升级
+  - 计算物料需求、生成采购申请
+  - 导入、导出
+
+#### 9.3 委外加工管理
+- **委外订单**：
+  - 订单编号、委外厂商
+  - 委外类型（来料加工/包工包料）
+  - 产品、委外数量
+  - 交货日期、收货仓库
+  - 原料明细（发料数量、退料数量）
+  - 加工费、运输费
+  - 订单金额、付款状态
+  - 订单状态、审核状态
+  - 业务员、制单/审核人
+- **委外发料**：
+  - 发料单号、委外订单
+  - 发料日期、仓库
+  - 物料明细、发料数量
+  - 领料人、发料人
+  - 备注
+- **委外收货**：
+  - 收货单号、委外订单
+  - 收货日期、仓库
+  - 产品明细、收货数量
+  - 合格数量、不合格数量
+  - 收货人、验收人
+  - 备注
+- **委外退货**：
+  - 退货单号、关联收货单
+  - 退货日期、厂商
+  - 退货原因、退货明细
+  - 退货数量、退款金额
+  - 审批状态
+- **操作按钮**：
+  - 新增订单、生成发料单、生成收货单
+  - 审核、反审核
+  - 打印、导出
+
+#### 9.4 生产报表
+- **生产统计**：
+  - 生产进度统计
+  - 产量统计（按日/周/月）
+  - 工时统计
+  - 良品率统计
+- **物料分析**：
+  - 物料消耗分析
+  - 领料/退料明细
+  - 委外加工统计
+- **设备分析**：
+  - 设备利用率
+  - 设备故障统计
+  - 维修保养记录
+
+### 10. 售后管理
+#### 10.1 售后服务
+- **维修申请**：
+  - 申请单号、客户
+  - 产品、故障描述
+  - 购买日期、保修状态
+  - 上门地址、联系人、电话
+  - 申请时间、期望服务时间
+  - 服务类型（上门维修/返厂维修/远程指导）
+  - 优先级、状态
+  - 服务人员、服务时间
+  - 故障原因、解决方案
+  - 更换配件、维修费用
+  - 客户满意度
+- **配件管理**：
+  - 配件编码、配件名称
+  - 适用产品、配件类型
+  - 库存数量、安全库存
+  - 成本价、销售价
+  - 供应商
+- **服务统计**：
+  - 维修数量统计
+  - 故障类型分析
+  - 服务响应时间
+  - 客户满意度统计
+- **操作按钮**：
+  - 新增申请、分配服务人员
+  - 开始服务、完成服务
+  - 配件出库、费用结算
+  - 满意度回访
+  - 导入、导出
+
+#### 10.2 质量管理
+- **质检方案**：
+  - 方案编号、方案名称
+  - 适用产品、检验类型
+  - 检验项目、检验标准
+  - 抽检比例、合格标准
+  - 状态
+- **检验记录**：
+  - 记录编号、检验类型
+  - 关联单据（采购/生产/委外）
+  - 产品、批次号
+  - 检验数量、合格数量、不合格数量
+  - 不合格原因、处理方式
+  - 检验员、检验时间
+  - 检验结果、质检报告
+- **质量追溯**：
+  - 批次号、产品
+  - 生产日期、供应商
+  - 质检记录、销售记录
+  - 不合格处理记录
+- **操作按钮**：
+  - 新增方案、执行质检
+  - 不合格品处理
+  - 质检报告打印
+  - 批次追溯查询
+
+### 11. 系统设置
+#### 11.1 企业信息
 - **基本信息**：
   - 企业名称、简称、Logo
   - 联系方式、地址
@@ -447,7 +838,7 @@
   - 小数位数、货币符号
   - 库存计算方式
 
-#### 8.2 用户管理
+#### 11.2 用户管理
 - **部门管理**：
   - 部门名称、上级部门
   - 部门负责人、联系方式
@@ -459,7 +850,7 @@
   - 角色、权限、状态
   - 登录限制、操作权限
 
-#### 8.3 审批流程
+#### 11.3 审批流程
 - **流程配置**：
   - 流程名称、适用单据
   - 审批节点、审批方式
@@ -469,8 +860,62 @@
   - 审批人、审批结果
   - 审批意见
 
-### 9. AI应用（企业端）
-#### 9.1 智能采购
+#### 11.4 打印模板
+- **模板管理**：
+  - 模板类型、模板名称
+  - 适用单据类型
+  - 模板设计器（可视化拖拽设计）
+  - 支持自定义字段、条码、二维码
+  - 打印机配置
+- **系统模板**：
+  - 销售订单、发货单、出库单
+  - 采购订单、收货单、入库单
+  - 报价单、对账单
+  - 产品标签、物流标签
+- **操作按钮**：
+  - 新增模板、编辑模板
+  - 预览、打印测试
+  - 启用/禁用、设为默认
+
+#### 11.5 消息通知
+- **通知规则**：
+  - 通知类型（审批通知/预警通知/提醒通知）
+  - 触发条件
+  - 通知方式（站内信/邮件/短信/微信/钉钉）
+  - 接收人员（可配置动态接收人）
+- **消息模板**：
+  - 模板名称、模板类型
+  - 模板内容（支持变量）
+  - 发送方式
+- **通知记录**：
+  - 通知内容、接收人
+  - 发送时间、发送状态
+  - 阅读时间、阅读状态
+- **操作按钮**：
+  - 新增规则、新增模板
+  - 测试发送
+  - 查看记录
+
+#### 11.6 附件管理
+- **附件配置**：
+  - 附件类型（图片/文档/视频/音频）
+  - 单据类型关联
+  - 是否必填、上传数量限制
+  - 文件大小限制、格式限制
+  - 存储路径配置
+- **附件列表**：
+  - 附件名称、文件类型
+  - 文件大小、上传时间
+  - 上传人
+  - 关联单据
+  - 预览、下载
+- **操作按钮**：
+  - 上传、下载
+  - 预览、删除
+  - 批量下载
+
+### 12. AI应用（企业端）
+#### 12.1 智能采购
 - **需求预测**：
   - 基于历史销售数据预测采购需求
   - 考虑季节性因素、市场趋势
@@ -481,7 +926,7 @@
   - 库存不足自动提醒
   - 批量采购优化建议
 
-#### 9.2 智能销售
+#### 12.2 智能销售
 - **客户画像**：
   - 客户购买行为分析
   - 客户价值评估
@@ -491,14 +936,42 @@
 - **价格优化**：
   - 动态定价建议
   - 促销策略推荐
+- **销售预测**：
+  - 基于历史数据预测销售额
+  - 区域销售趋势分析
 
-#### 9.3 智能库存
+#### 12.3 智能库存
 - **库存优化**：
   - 安全库存建议
   - 库存结构优化
 - **智能预警**：
   - 临期商品提醒
   - 滞销商品分析
+
+#### 12.4 智能CRM
+- **线索评分**：
+  - AI评估线索质量
+  - 推荐跟进优先级
+- **商机预测**：
+  - 赢单概率预测
+  - 流失风险预警
+- **智能跟进**：
+  - 最佳跟进时间推荐
+  - 跟进话术建议
+- **客户细分**：
+  - 基于行为自动分群
+  - 精准营销策略推荐
+
+#### 12.5 智能客服
+- **智能问答**：
+  - 自动回答常见问题
+  - 7x24小时在线服务
+- **工单分类**：
+  - 自动识别问题类型
+  - 智能分配处理人
+- **知识推荐**：
+  - 相似问题解决方案
+  - 知识库自动更新
 
 ## 四、移动端功能设计
 
@@ -533,7 +1006,32 @@
   - 查看库存数量
   - 查看价格信息
 
-### 4. 单据处理
+### 4. CRM移动功能
+- **客户管理**：
+  - 客户列表、客户详情
+  - 快速添加客户、编辑客户
+  - 客户定位（地图查看）
+  - 拨打电话、发送微信
+- **线索跟进**：
+  - 线索列表、线索详情
+  - 线索转化
+  - 快速添加线索
+- **商机管理**：
+  - 商机列表、商机详情
+  - 阶段推进
+  - 赢单/输单标记
+- **跟进记录**：
+  - 快速添加跟进记录
+  - 语音录入（语音转文字）
+  - 拍照上传
+  - 跟进提醒
+- **外勤打卡**：
+  - 客户拜访打卡
+  - 签到/签退
+  - 拍照定位
+  - 拜访轨迹记录
+
+### 5. 单据处理
 - **审批中心**：
   - 待审批单据列表
   - 查看详情、批准/驳回
@@ -543,16 +1041,17 @@
   - 单据状态跟踪
   - 单据详情查看
 
-### 5. 消息中心
+### 6. 消息中心
 - **系统消息**：
   - 系统公告、更新通知
 - **业务消息**：
   - 单据审批通知
   - 库存预警提醒
+  - 跟进提醒
 - **互动消息**：
   - 客户留言、供应商消息
 
-### 6. 我的
+### 7. 我的
 - **个人信息**：
   - 基本信息、修改密码
 - **常用功能**：
@@ -1234,6 +1733,635 @@ CREATE TABLE erp_system_config (
 ) COMMENT='系统参数表';
 ```
 
+#### 2.7 客户关系管理（CRM）表
+
+```sql
+-- 线索表
+CREATE TABLE crm_lead (
+    lead_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '线索ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    lead_no VARCHAR(50) NOT NULL COMMENT '线索编号',
+    lead_name VARCHAR(200) NOT NULL COMMENT '线索名称',
+    contact_person VARCHAR(50) COMMENT '联系人',
+    contact_phone VARCHAR(20) COMMENT '联系电话',
+    wechat VARCHAR(100) COMMENT '微信',
+    expected_demand TEXT COMMENT '预计需求',
+    budget_amount DECIMAL(10,2) DEFAULT 0 COMMENT '预算金额',
+    expected_deal_date DATE COMMENT '预计成交时间',
+    intent_level VARCHAR(10) DEFAULT 'C' COMMENT '意向等级:A/B/C/D',
+    industry VARCHAR(100) COMMENT '所属行业',
+    company_size VARCHAR(50) COMMENT '公司规模',
+    province VARCHAR(50) COMMENT '省份',
+    city VARCHAR(50) COMMENT '城市',
+    address VARCHAR(500) COMMENT '详细地址',
+    source_type VARCHAR(20) COMMENT '来源类型',
+    source_detail VARCHAR(200) COMMENT '渠道细分',
+    source_code VARCHAR(100) COMMENT '来源追踪码',
+    owner_id BIGINT COMMENT '负责人ID',
+    owner_name VARCHAR(50) COMMENT '负责人',
+    collaborator_ids TEXT COMMENT '协同人ID列表',
+    status TINYINT DEFAULT 0 COMMENT '状态:0待跟进 1跟进中 2已转化 3已流失 4已无效',
+    first_contact_time DATETIME COMMENT '首次接触时间',
+    last_follow_time DATETIME COMMENT '最后跟进时间',
+    follow_count INT DEFAULT 0 COMMENT '跟进次数',
+    converted_customer_id BIGINT COMMENT '转化后的客户ID',
+    converted_time DATETIME COMMENT '转化时间',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, lead_no)
+) COMMENT='线索表';
+
+-- 商机表
+CREATE TABLE crm_opportunity (
+    opportunity_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '商机ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    opportunity_no VARCHAR(50) NOT NULL COMMENT '商机编号',
+    opportunity_name VARCHAR(200) NOT NULL COMMENT '商机名称',
+    customer_id BIGINT COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    contact_id BIGINT COMMENT '联系人ID',
+    contact_name VARCHAR(50) COMMENT '联系人',
+    opportunity_amount DECIMAL(10,2) DEFAULT 0 COMMENT '商机金额',
+    expected_deal_date DATE COMMENT '预计成交日期',
+    source_type VARCHAR(20) COMMENT '商机来源',
+    opportunity_type VARCHAR(20) COMMENT '商机类型',
+    stage VARCHAR(50) NOT NULL COMMENT '销售阶段',
+    stage_days INT DEFAULT 0 COMMENT '阶段停留天数',
+    owner_id BIGINT COMMENT '负责人ID',
+    owner_name VARCHAR(50) COMMENT '负责人',
+    collaborator_ids TEXT COMMENT '协同人ID列表',
+    competitor TEXT COMMENT '竞争对手信息',
+    win_probability DECIMAL(5,2) DEFAULT 0 COMMENT '赢单概率',
+    expected_commission DECIMAL(10,2) DEFAULT 0 COMMENT '预计佣金',
+    next_action TEXT COMMENT '下一步行动',
+    next_follow_time DATETIME COMMENT '下次跟进时间',
+    status TINYINT DEFAULT 0 COMMENT '状态:0进行中 1已赢单 2已输单 3已暂停',
+    won_lost_reason TEXT COMMENT '赢单/输单原因',
+    related_order_id BIGINT COMMENT '关联销售订单ID',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, opportunity_no)
+) COMMENT='商机表';
+
+-- 商机阶段配置表
+CREATE TABLE crm_stage_config (
+    stage_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '阶段ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    stage_code VARCHAR(50) NOT NULL COMMENT '阶段编码',
+    stage_name VARCHAR(50) NOT NULL COMMENT '阶段名称',
+    stage_order INT NOT NULL COMMENT '阶段顺序',
+    expected_days INT DEFAULT 0 COMMENT '预计天数',
+    win_probability DECIMAL(5,2) DEFAULT 0 COMMENT '赢单概率',
+    is_default TINYINT DEFAULT 0 COMMENT '是否默认',
+    status TINYINT DEFAULT 0 COMMENT '状态:0启用 1禁用',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间'
+) COMMENT='商机阶段配置表';
+
+-- 客户联系人表
+CREATE TABLE crm_contact (
+    contact_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '联系人ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    contact_no VARCHAR(50) NOT NULL COMMENT '联系人编号',
+    customer_id BIGINT NOT NULL COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    name VARCHAR(50) NOT NULL COMMENT '姓名',
+    position VARCHAR(100) COMMENT '职位',
+    department VARCHAR(100) COMMENT '部门',
+    mobile VARCHAR(20) COMMENT '手机',
+    phone VARCHAR(20) COMMENT '电话',
+    wechat VARCHAR(100) COMMENT '微信',
+    email VARCHAR(100) COMMENT '邮箱',
+    gender TINYINT COMMENT '性别:0男 1女 2未知',
+    birthday DATE COMMENT '生日',
+    decision_role VARCHAR(20) COMMENT '决策角色:决策者/影响者/执行者/商务对接',
+    marital_status VARCHAR(20) COMMENT '婚姻状况',
+    hobbies TEXT COMMENT '爱好',
+    is_primary TINYINT DEFAULT 0 COMMENT '是否首要联系人',
+    owner_id BIGINT COMMENT '负责人ID',
+    status TINYINT DEFAULT 0 COMMENT '状态:0在职 1离职',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, contact_no)
+) COMMENT='客户联系人表';
+
+-- 跟进记录表
+CREATE TABLE crm_follow_record (
+    record_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '记录ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    record_no VARCHAR(50) NOT NULL COMMENT '记录编号',
+    customer_id BIGINT COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    contact_id BIGINT COMMENT '联系人ID',
+    contact_name VARCHAR(50) COMMENT '联系人',
+    opportunity_id BIGINT COMMENT '商机ID',
+    opportunity_name VARCHAR(200) COMMENT '商机名称',
+    follow_type VARCHAR(20) NOT NULL COMMENT '跟进方式',
+    follow_time DATETIME NOT NULL COMMENT '跟进时间',
+    follower_id BIGINT NOT NULL COMMENT '跟进人ID',
+    follower_name VARCHAR(50) COMMENT '跟进人',
+    follow_subject VARCHAR(200) COMMENT '跟进主题',
+    follow_content TEXT COMMENT '跟进内容',
+    next_follow_time DATETIME COMMENT '下次跟进时间',
+    next_plan TEXT COMMENT '下次跟进计划',
+    follow_result VARCHAR(20) COMMENT '跟进结果',
+    customer_feedback TEXT COMMENT '客户反馈',
+    customer_demand TEXT COMMENT '客户需求',
+    attachments TEXT COMMENT '关联附件JSON',
+    is_remind TINYINT DEFAULT 0 COMMENT '是否需要提醒',
+    remind_time DATETIME COMMENT '提醒时间',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    UNIQUE KEY uk_tenant_no (tenant_id, record_no)
+) COMMENT='跟进记录表';
+
+-- 客户公海池表
+CREATE TABLE crm_customer_pool (
+    pool_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '池ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    customer_id BIGINT NOT NULL COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    original_owner_id BIGINT COMMENT '原负责人ID',
+    original_owner_name VARCHAR(50) COMMENT '原负责人',
+    reclaim_reason VARCHAR(200) COMMENT '回收原因',
+    pool_days INT DEFAULT 0 COMMENT '在公海池天数',
+    last_follow_time DATETIME COMMENT '最后跟进时间',
+    follow_count INT DEFAULT 0 COMMENT '跟进次数',
+    customer_level VARCHAR(10) COMMENT '客户等级',
+    intent_level VARCHAR(10) COMMENT '意向度',
+    is_claimed TINYINT DEFAULT 0 COMMENT '是否已领取',
+    claimed_time DATETIME COMMENT '领取时间',
+    claimed_by BIGINT COMMENT '领取人ID',
+    claimed_name VARCHAR(50) COMMENT '领取人',
+    create_time DATETIME COMMENT '创建时间',
+    update_time DATETIME COMMENT '更新时间'
+) COMMENT='客户公海池表';
+
+-- 客户标签表
+CREATE TABLE crm_customer_tag (
+    tag_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '标签ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    tag_name VARCHAR(50) NOT NULL COMMENT '标签名称',
+    tag_type VARCHAR(20) NOT NULL COMMENT '标签类型:system/system_auto/custom',
+    tag_category VARCHAR(50) COMMENT '标签分类',
+    tag_color VARCHAR(20) COMMENT '标签颜色',
+    sort_order INT DEFAULT 0 COMMENT '排序',
+    usage_count INT DEFAULT 0 COMMENT '使用次数',
+    status TINYINT DEFAULT 0 COMMENT '状态:0启用 1禁用',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注'
+) COMMENT='客户标签表';
+
+-- 客户标签关联表
+CREATE TABLE crm_customer_tag_relation (
+    relation_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '关联ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    customer_id BIGINT NOT NULL COMMENT '客户ID',
+    tag_id BIGINT NOT NULL COMMENT '标签ID',
+    tagged_by BIGINT COMMENT '打标人ID',
+    tagged_time DATETIME COMMENT '打标时间',
+    UNIQUE KEY uk_tenant_customer_tag (tenant_id, customer_id, tag_id)
+) COMMENT='客户标签关联表';
+
+-- 服务工单表
+CREATE TABLE crm_service_ticket (
+    ticket_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '工单ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    ticket_no VARCHAR(50) NOT NULL COMMENT '工单编号',
+    ticket_title VARCHAR(200) NOT NULL COMMENT '工单标题',
+    customer_id BIGINT COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    contact_id BIGINT COMMENT '联系人ID',
+    contact_name VARCHAR(50) COMMENT '联系人',
+    ticket_type VARCHAR(20) NOT NULL COMMENT '工单类型',
+    priority VARCHAR(20) DEFAULT 'MEDIUM' COMMENT '优先级:URGENT/HIGH/MEDIUM/LOW',
+    status TINYINT DEFAULT 0 COMMENT '状态:0待处理 1处理中 2待客户确认 3已关闭 4已撤销',
+    handler_id BIGINT COMMENT '处理人ID',
+    handler_name VARCHAR(50) COMMENT '处理人',
+    handle_dept_id BIGINT COMMENT '处理部门ID',
+    handle_dept_name VARCHAR(100) COMMENT '处理部门',
+    source_type VARCHAR(20) COMMENT '工单来源',
+    related_order_id BIGINT COMMENT '关联订单ID',
+    related_order_no VARCHAR(50) COMMENT '关联订单号',
+    related_product_id BIGINT COMMENT '关联产品ID',
+    related_product_name VARCHAR(200) COMMENT '关联产品',
+    problem_desc TEXT COMMENT '问题描述',
+    solution TEXT COMMENT '处理方案',
+    satisfaction TINYINT COMMENT '客户满意度:1-5分',
+    customer_comment TEXT COMMENT '客户评价',
+    create_time DATETIME COMMENT '创建时间',
+    finish_time DATETIME COMMENT '完成时间',
+    work_duration INT DEFAULT 0 COMMENT '工作时长(分钟)',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, ticket_no)
+) COMMENT='服务工单表';
+
+-- 服务记录表
+CREATE TABLE crm_service_record (
+    record_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '记录ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    ticket_id BIGINT NOT NULL COMMENT '工单ID',
+    handler_id BIGINT COMMENT '处理人ID',
+    handler_name VARCHAR(50) COMMENT '处理人',
+    handle_time DATETIME COMMENT '处理时间',
+    handle_content TEXT COMMENT '处理内容',
+    handle_result TEXT COMMENT '处理结果',
+    attachments TEXT COMMENT '关联附件JSON',
+    internal_remark TEXT COMMENT '内部备注',
+    create_time DATETIME COMMENT '创建时间'
+) COMMENT='服务记录表';
+
+-- 回访计划表
+CREATE TABLE crm_return_visit_plan (
+    plan_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '计划ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    plan_no VARCHAR(50) NOT NULL COMMENT '计划编号',
+    plan_name VARCHAR(200) NOT NULL COMMENT '计划名称',
+    visit_type VARCHAR(20) NOT NULL COMMENT '回访类型',
+    visit_method VARCHAR(20) COMMENT '回访方式:电话/微信/上门',
+    planned_visit_time DATE COMMENT '计划回访时间',
+    executor_id BIGINT COMMENT '执行人ID',
+    executor_name VARCHAR(50) COMMENT '执行人',
+    filter_conditions TEXT COMMENT '筛选条件JSON',
+    visit_template_id BIGINT COMMENT '回访模板ID',
+    visit_questions TEXT COMMENT '回访问题JSON',
+    status TINYINT DEFAULT 0 COMMENT '状态:0待执行 1执行中 2已完成 3已取消',
+    total_count INT DEFAULT 0 COMMENT '总客户数',
+    completed_count INT DEFAULT 0 COMMENT '已完成数',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, plan_no)
+) COMMENT='回访计划表';
+
+-- 回访记录表
+CREATE TABLE crm_return_visit_record (
+    record_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '记录ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    plan_id BIGINT COMMENT '回访计划ID',
+    customer_id BIGINT NOT NULL COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    contact_id BIGINT COMMENT '联系人ID',
+    contact_name VARCHAR(50) COMMENT '联系人',
+    visit_time DATETIME COMMENT '回访时间',
+    visitor_id BIGINT COMMENT '回访人ID',
+    visitor_name VARCHAR(50) COMMENT '回访人',
+    visit_method VARCHAR(20) COMMENT '回访方式',
+    visit_questions TEXT COMMENT '回访问题及答案JSON',
+    satisfaction TINYINT COMMENT '客户满意度:1-5分',
+    customer_feedback TEXT COMMENT '客户反馈',
+    next_plan TEXT COMMENT '后续跟进计划',
+    recording_url VARCHAR(500) COMMENT '关联录音地址',
+    attachments TEXT COMMENT '关联附件JSON',
+    create_time DATETIME COMMENT '创建时间'
+) COMMENT='回访记录表';
+```
+
+#### 2.8 生产管理表
+
+```sql
+-- 生产工单表
+CREATE TABLE mes_production_order (
+    order_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '工单ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    order_no VARCHAR(50) NOT NULL COMMENT '工单编号',
+    order_name VARCHAR(200) COMMENT '工单名称',
+    production_type TINYINT DEFAULT 0 COMMENT '生产类型:0自产 1委外加工',
+    related_sale_order_id BIGINT COMMENT '关联销售订单ID',
+    related_sale_order_no VARCHAR(50) COMMENT '关联销售订单号',
+    customer_id BIGINT COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    product_id BIGINT NOT NULL COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    plan_quantity DECIMAL(10,2) NOT NULL COMMENT '计划数量',
+    completed_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '完成数量',
+    qualified_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '合格数量',
+    defective_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '报废数量',
+    plan_start_time DATETIME COMMENT '计划开工时间',
+    plan_end_time DATETIME COMMENT '计划完工时间',
+    actual_start_time DATETIME COMMENT '实际开工时间',
+    actual_end_time DATETIME COMMENT '实际完工时间',
+    workshop_id BIGINT COMMENT '生产车间ID',
+    workshop_name VARCHAR(100) COMMENT '生产车间',
+    production_line_id BIGINT COMMENT '生产线ID',
+    production_line_name VARCHAR(100) COMMENT '生产线',
+    owner_id BIGINT COMMENT '负责人ID',
+    owner_name VARCHAR(50) COMMENT '负责人',
+    status TINYINT DEFAULT 0 COMMENT '状态:0未开始 1生产中 2已暂停 3已完成 4已关闭',
+    material_status TINYINT DEFAULT 0 COMMENT '领料状态:0未领料 1部分领料 2已领料',
+    stock_status TINYINT DEFAULT 0 COMMENT '入库状态:0未入库 1部分入库 2已入库',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, order_no)
+) COMMENT='生产工单表';
+
+-- 工序配置表
+CREATE TABLE mes_process_config (
+    process_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '工序ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    process_code VARCHAR(50) NOT NULL COMMENT '工序编码',
+    process_name VARCHAR(100) NOT NULL COMMENT '工序名称',
+    product_id BIGINT COMMENT '产品ID',
+    process_order INT NOT NULL COMMENT '工序顺序',
+    process_type VARCHAR(20) DEFAULT 'MAIN' COMMENT '工序类型:MAIN-主要工序 AUX-辅助工序',
+    standard_hours DECIMAL(10,2) DEFAULT 0 COMMENT '标准工时',
+    piece_price DECIMAL(10,2) DEFAULT 0 COMMENT '计件单价',
+    process_requirement TEXT COMMENT '工艺要求',
+    quality_standard TEXT COMMENT '质量标准',
+    required_equipment TEXT COMMENT '所需设备JSON',
+    required_skills TEXT COMMENT '所需技能JSON',
+    status TINYINT DEFAULT 0 COMMENT '状态:0启用 1禁用',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_code (tenant_id, process_code)
+) COMMENT='工序配置表';
+
+-- 生产派工表
+CREATE TABLE mes_production_dispatch (
+    dispatch_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '派工ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    dispatch_no VARCHAR(50) NOT NULL COMMENT '派工单号',
+    production_order_id BIGINT NOT NULL COMMENT '生产工单ID',
+    production_order_no VARCHAR(50) COMMENT '工单编号',
+    process_id BIGINT NOT NULL COMMENT '工序ID',
+    process_name VARCHAR(100) COMMENT '工序名称',
+    dispatch_quantity DECIMAL(10,2) NOT NULL COMMENT '派工数量',
+    worker_id BIGINT COMMENT '派工人员ID',
+    worker_name VARCHAR(50) COMMENT '派工人员',
+    equipment_id BIGINT COMMENT '派工设备ID',
+    equipment_name VARCHAR(100) COMMENT '派工设备',
+    plan_start_time DATETIME COMMENT '计划开工',
+    plan_end_time DATETIME COMMENT '计划完工',
+    actual_start_time DATETIME COMMENT '实际开工',
+    actual_end_time DATETIME COMMENT '实际完工',
+    completed_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '完工数量',
+    qualified_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '合格数量',
+    defective_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '报废数量',
+    work_hours DECIMAL(10,2) DEFAULT 0 COMMENT '工时统计',
+    piece_wage DECIMAL(10,2) DEFAULT 0 COMMENT '计件工资',
+    status TINYINT DEFAULT 0 COMMENT '状态:0未开始 1进行中 2已完成',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, dispatch_no)
+) COMMENT='生产派工表';
+
+-- BOM表
+CREATE TABLE mes_bom (
+    bom_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT 'BOMID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    bom_no VARCHAR(50) NOT NULL COMMENT 'BOM编号',
+    bom_name VARCHAR(200) NOT NULL COMMENT 'BOM名称',
+    product_id BIGINT NOT NULL COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    version VARCHAR(20) COMMENT '版本号',
+    effective_date DATE COMMENT '生效日期',
+    expiry_date DATE COMMENT '失效日期',
+    status TINYINT DEFAULT 0 COMMENT '状态:0草稿 1正式 2失效',
+    checker_id BIGINT COMMENT '审核人ID',
+    checker_name VARCHAR(50) COMMENT '审核人',
+    check_time DATETIME COMMENT '审核时间',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, bom_no)
+) COMMENT='BOM表';
+
+-- BOM明细表
+CREATE TABLE mes_bom_detail (
+    detail_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '明细ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    bom_id BIGINT NOT NULL COMMENT 'BOMID',
+    parent_product_id BIGINT NOT NULL COMMENT '父项产品ID',
+    child_material_id BIGINT NOT NULL COMMENT '子项物料ID',
+    material_code VARCHAR(50) COMMENT '物料编码',
+    material_name VARCHAR(200) COMMENT '物料名称',
+    quantity DECIMAL(10,4) NOT NULL COMMENT '用量',
+    loss_rate DECIMAL(5,2) DEFAULT 0 COMMENT '损耗率',
+    level_num INT DEFAULT 1 COMMENT '层级',
+    sort_order INT DEFAULT 0 COMMENT '序号',
+    alternative_material_id BIGINT COMMENT '替代物料ID',
+    is_key_part TINYINT DEFAULT 0 COMMENT '是否关键件',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间'
+) COMMENT='BOM明细表';
+
+-- 物料需求计划表
+CREATE TABLE mes_mrp_plan (
+    plan_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '计划ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    plan_no VARCHAR(50) NOT NULL COMMENT '计划编号',
+    plan_type VARCHAR(20) COMMENT '计划类型',
+    plan_cycle VARCHAR(20) COMMENT '计划周期',
+    plan_date DATE COMMENT '计划日期',
+    product_id BIGINT NOT NULL COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    plan_quantity DECIMAL(10,2) NOT NULL COMMENT '计划数量',
+    stock_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '库存数量',
+    on_way_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '在途数量',
+    required_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '需求数量',
+    suggest_purchase_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '建议采购数量',
+    suggest_arrival_date DATE COMMENT '建议到货时间',
+    status TINYINT DEFAULT 0 COMMENT '计划状态:0待执行 1已执行',
+    execute_status TINYINT DEFAULT 0 COMMENT '执行状态:0未执行 1部分执行 2已完成',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    UNIQUE KEY uk_tenant_no (tenant_id, plan_no)
+) COMMENT='物料需求计划表';
+
+-- 委外订单表
+CREATE TABLE mes_subcontract_order (
+    order_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '订单ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    order_no VARCHAR(50) NOT NULL COMMENT '订单编号',
+    supplier_id BIGINT NOT NULL COMMENT '委外厂商ID',
+    supplier_name VARCHAR(200) COMMENT '厂商名称',
+    subcontract_type TINYINT DEFAULT 0 COMMENT '委外类型:0来料加工 1包工包料',
+    product_id BIGINT NOT NULL COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    subcontract_quantity DECIMAL(10,2) NOT NULL COMMENT '委外数量',
+    delivery_date DATE COMMENT '交货日期',
+    warehouse_id BIGINT COMMENT '收货仓库ID',
+    warehouse_name VARCHAR(100) COMMENT '仓库名称',
+    processing_fee DECIMAL(10,2) DEFAULT 0 COMMENT '加工费',
+    freight_fee DECIMAL(10,2) DEFAULT 0 COMMENT '运输费',
+    order_amount DECIMAL(10,2) DEFAULT 0 COMMENT '订单金额',
+    payment_status TINYINT DEFAULT 0 COMMENT '付款状态:0未付款 1部分付款 2已付清',
+    order_status TINYINT DEFAULT 0 COMMENT '订单状态:0草稿 1待审核 2已确认 3部分收货 4已完成 5已取消',
+    approval_status TINYINT DEFAULT 0 COMMENT '审核状态:0未审核 1已审核',
+    salesman_id BIGINT COMMENT '业务员ID',
+    salesman_name VARCHAR(50) COMMENT '业务员',
+    maker_id BIGINT COMMENT '制单人ID',
+    maker_name VARCHAR(50) COMMENT '制单人',
+    checker_id BIGINT COMMENT '审核人ID',
+    checker_name VARCHAR(50) COMMENT '审核人',
+    check_time DATETIME COMMENT '审核时间',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, order_no)
+) COMMENT='委外订单表';
+```
+
+#### 2.9 售后管理表
+
+```sql
+-- 维修申请表
+CREATE TABLE aftersale_repair_request (
+    request_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '申请ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    request_no VARCHAR(50) NOT NULL COMMENT '申请单号',
+    customer_id BIGINT COMMENT '客户ID',
+    customer_name VARCHAR(200) COMMENT '客户名称',
+    contact_person VARCHAR(50) COMMENT '联系人',
+    contact_phone VARCHAR(20) COMMENT '联系电话',
+    product_id BIGINT COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    fault_description TEXT COMMENT '故障描述',
+    buy_date DATE COMMENT '购买日期',
+    warranty_status TINYINT DEFAULT 1 COMMENT '保修状态:0保外 1保内',
+    service_address VARCHAR(500) COMMENT '上门地址',
+    service_type VARCHAR(20) COMMENT '服务类型:上门维修/返厂维修/远程指导',
+    request_time DATETIME COMMENT '申请时间',
+    expected_service_time DATETIME COMMENT '期望服务时间',
+    priority VARCHAR(20) DEFAULT 'MEDIUM' COMMENT '优先级:URGENT/HIGH/MEDIUM/LOW',
+    status TINYINT DEFAULT 0 COMMENT '状态:0待分配 1已分配 2处理中 3已完成 4已取消',
+    service_user_id BIGINT COMMENT '服务人员ID',
+    service_user_name VARCHAR(50) COMMENT '服务人员',
+    service_time DATETIME COMMENT '服务时间',
+    fault_cause TEXT COMMENT '故障原因',
+    solution TEXT COMMENT '解决方案',
+    parts_used TEXT COMMENT '更换配件JSON',
+    service_fee DECIMAL(10,2) DEFAULT 0 COMMENT '维修费用',
+    satisfaction TINYINT COMMENT '客户满意度:1-5分',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_no (tenant_id, request_no)
+) COMMENT='维修申请表';
+
+-- 维修配件表
+CREATE TABLE aftersale_repair_part (
+    part_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '配件ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    part_code VARCHAR(50) NOT NULL COMMENT '配件编码',
+    part_name VARCHAR(200) NOT NULL COMMENT '配件名称',
+    applicable_products TEXT COMMENT '适用产品JSON',
+    part_type VARCHAR(20) COMMENT '配件类型',
+    specification VARCHAR(200) COMMENT '规格型号',
+    unit VARCHAR(20) COMMENT '单位',
+    cost_price DECIMAL(10,2) DEFAULT 0 COMMENT '成本价',
+    sale_price DECIMAL(10,2) DEFAULT 0 COMMENT '销售价',
+    stock_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '库存数量',
+    safety_stock DECIMAL(10,2) DEFAULT 0 COMMENT '安全库存',
+    supplier_id BIGINT COMMENT '供应商ID',
+    supplier_name VARCHAR(200) COMMENT '供应商名称',
+    status TINYINT DEFAULT 0 COMMENT '状态:0启用 1禁用',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_code (tenant_id, part_code)
+) COMMENT='维修配件表';
+
+-- 质检方案表
+CREATE TABLE qms_inspection_scheme (
+    scheme_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '方案ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    scheme_code VARCHAR(50) NOT NULL COMMENT '方案编码',
+    scheme_name VARCHAR(200) NOT NULL COMMENT '方案名称',
+    product_id BIGINT COMMENT '适用产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    inspection_type VARCHAR(20) COMMENT '检验类型:IQC-来料检验 IPQC-过程检验 FQC-最终检验 OQC-出货检验',
+    inspection_items TEXT COMMENT '检验项目JSON',
+    sample_ratio DECIMAL(5,2) DEFAULT 100 COMMENT '抽检比例',
+    qualified_standard DECIMAL(5,2) DEFAULT 100 COMMENT '合格标准',
+    status TINYINT DEFAULT 0 COMMENT '状态:0启用 1禁用',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    remark VARCHAR(500) COMMENT '备注',
+    UNIQUE KEY uk_tenant_code (tenant_id, scheme_code)
+) COMMENT='质检方案表';
+
+-- 质检记录表
+CREATE TABLE qms_inspection_record (
+    record_id BIGINT PRIMARY KEY AUTO_INCREMENT COMMENT '记录ID',
+    tenant_id BIGINT NOT NULL COMMENT '租户ID',
+    record_no VARCHAR(50) NOT NULL COMMENT '记录编号',
+    inspection_type VARCHAR(20) NOT NULL COMMENT '检验类型',
+    related_bill_type VARCHAR(20) COMMENT '关联单据类型',
+    related_bill_id BIGINT COMMENT '关联单据ID',
+    related_bill_no VARCHAR(50) COMMENT '关联单据号',
+    product_id BIGINT NOT NULL COMMENT '产品ID',
+    product_code VARCHAR(50) COMMENT '产品编码',
+    product_name VARCHAR(200) COMMENT '产品名称',
+    batch_no VARCHAR(50) COMMENT '批次号',
+    inspection_quantity DECIMAL(10,2) NOT NULL COMMENT '检验数量',
+    qualified_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '合格数量',
+    unqualified_quantity DECIMAL(10,2) DEFAULT 0 COMMENT '不合格数量',
+    unqualified_reason TEXT COMMENT '不合格原因',
+    handle_method TEXT COMMENT '处理方式',
+    inspector_id BIGINT COMMENT '检验员ID',
+    inspector_name VARCHAR(50) COMMENT '检验员',
+    inspection_time DATETIME COMMENT '检验时间',
+    inspection_result VARCHAR(20) COMMENT '检验结果:QUALIFIED-合格 UNQUALIFIED-不合格',
+    report_url VARCHAR(500) COMMENT '质检报告地址',
+    create_by VARCHAR(64) DEFAULT '' COMMENT '创建者',
+    create_time DATETIME COMMENT '创建时间',
+    update_by VARCHAR(64) DEFAULT '' COMMENT '更新者',
+    update_time DATETIME COMMENT '更新时间',
+    UNIQUE KEY uk_tenant_no (tenant_id, record_no)
+) COMMENT='质检记录表';
+```
+
 ### 3. AI应用相关表
 
 ```sql
@@ -1402,9 +2530,77 @@ CREATE TABLE ai_prediction_task (
   - 优化促销活动
   - 提高客户满意度
 
-### 4. 智能客服
+### 4. 智能CRM
 
-#### 4.1 智能问答
+#### 4.1 线索评分
+- **功能描述**：AI自动评估线索质量，推荐跟进优先级
+- **数据输入**：
+  - 线索基本信息（行业、规模、预算）
+  - 历史转化数据
+  - 跟进记录
+  - 外部数据补充
+- **AI输出**：
+  - 线索质量评分（0-100分）
+  - 转化概率预测
+  - 推荐跟进策略
+  - 优先级排序
+- **应用场景**：
+  - 自动线索筛选
+  - 销售资源优化分配
+  - 提高转化率
+
+#### 4.2 商机预测
+- **功能描述**：预测商机赢单概率，预警流失风险
+- **数据输入**：
+  - 商机阶段历史数据
+  - 客户行为特征
+  - 竞争对手信息
+  - 市场环境数据
+- **AI输出**：
+  - 赢单概率预测
+  - 预计成交时间
+  - 流失风险等级
+  - 赢单/输单原因分析
+- **应用场景**：
+  - 销售漏斗优化
+  - 重点关注商机识别
+  - 提前干预高风险商机
+
+#### 4.3 智能跟进
+- **功能描述**：推荐最佳跟进时间和话术
+- **数据输入**：
+  - 客户互动历史
+  - 跟进效果数据
+  - 客户行为模式
+- **AI输出**：
+  - 最佳跟进时间推荐
+  - 跟进方式建议
+  - 话术模板推荐
+  - 跟进频率建议
+- **应用场景**：
+  - 提高跟进效率
+  - 提升客户体验
+  - 优化销售流程
+
+#### 4.4 客户细分
+- **功能描述**：基于客户行为自动分群，支持精准营销
+- **数据输入**：
+  - 客户交易数据
+  - 行为数据
+  - 属性数据
+- **AI输出**：
+  - 客户群体分类
+  - 群体特征分析
+  - 营销策略推荐
+  - 产品推荐
+- **应用场景**：
+  - 精准营销活动
+  - 差异化服务
+  - 客户生命周期管理
+
+### 5. 智能客服
+
+#### 5.1 智能问答
 - **功能描述**：自动回答常见问题，提供7x24小时服务
 - **功能特点**：
   - 自然语言理解
@@ -1416,25 +2612,40 @@ CREATE TABLE ai_prediction_task (
   - 售后服务
   - 订单查询
 
-#### 4.2 智能推荐
-- **功能描述**：基于客户行为和偏好，推荐相关商品
+#### 5.2 工单智能分类
+- **功能描述**：自动识别问题类型，智能分配处理人
 - **数据输入**：
-  - 浏览历史
-  - 购买历史
-  - 相似客户行为
-  - 商品关联规则
+  - 工单描述
+  - 历史工单数据
+  - 处理人专长
 - **AI输出**：
-  - 个性化商品推荐
-  - 搭配建议
-  - 价格提醒
+  - 问题分类
+  - 处理人推荐
+  - 优先级评估
+  - 相似工单推荐
 - **应用场景**：
-  - 提升客单价
-  - 改善购物体验
-  - 增加复购率
+  - 工单自动分类
+  - 智能路由
+  - 提高处理效率
 
-### 5. 智能风控
+#### 5.3 知识推荐
+- **功能描述**：推荐相似问题的解决方案
+- **数据输入**：
+  - 历史工单
+  - 知识库文档
+  - 解决方案效果
+- **AI输出**：
+  - 相似问题匹配
+  - 解决方案推荐
+  - 成功率评估
+- **应用场景**：
+  - 辅助客服处理
+  - 提高解决率
+  - 知识库完善
 
-#### 5.1 信用评估
+### 6. 智能风控
+
+#### 6.1 信用评估
 - **功能描述**：评估客户和供应商的信用风险
 - **评估维度**：
   - 财务状况
@@ -1446,7 +2657,7 @@ CREATE TABLE ai_prediction_task (
   - 交易风险预警
   - 催收策略制定
 
-#### 5.2 异常检测
+#### 6.2 异常检测
 - **功能描述**：自动识别异常交易和操作
 - **监控内容**：
   - 异常大额订单
